@@ -1,3 +1,9 @@
+![Forge EC · Experimental elliptic-curve research library](./docs/assets/readme-masthead.svg)
+
+Not for production use. Read the security warning and implementation status below before using the library.
+
+---
+
 # Forge EC
 
 [![Crates.io](https://img.shields.io/crates/v/forge-ec-core.svg)](https://crates.io/crates/forge-ec-core)
